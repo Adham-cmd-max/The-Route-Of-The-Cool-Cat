@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Route Of The Cool Cat</title>
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <h1 id="h1">Welcome to The Route Of The Cool Cat</h1>
+    <h2 id="h2">Press The Button Below To Start Your Journey</h2>
+    <button id="btn1" >Start Journey</button>
+    <h1 id="h3" style="display: none;">Welcome The Cool Cat Will ensure Your Safety But You shall Never LIE</h1>
+    <button id="btn2" style="display: none;">press me to continue</button>
+    <img src="Cool Cat.png" alt="Cool Cat Image" style="display: none;" id="img1"/>
+    <h1 id="h4" style="display: none;">The Cool Cat's Ring Got Stolen What Will You Do? option 1: Search for it option 2: Not Now</h1>
+    <button id="btn3" style="display: none;">Search for it</button>
+    <button id="btn4" style="display: none;">Not Now</button>
+    <h1 id="special" style="display: none;">you feel sick and You hear a voice almost like your voice saying"FIND IT"</h1>
+    <h1 id="h5" style="display: none;">You Follow The Trail of Clues Left Behind by The Theif You Arrive at a Shop inside You find the thief your Choice option 1: Confront the thief option 2: Fight him</h1>
+    <button id="btn5" style="display: none;">Confront the thief</button>
+    <button id="btn6" style="display: none;">Fight him</button>
+    <h1 id="h6" style="display: none;">You Try to Fight The Thief But His Contract Comes And kills You And The theif And takes the Ring</h1>
+    <h1 id="h7" style="display: none;">You Confront The Thief He Tells You That You Can Deal With His Contarct And If You want it back you can option 1: Negotiate With the Contract option 2: Fight the contract</h1>
+    <button id="btn7" style="display: none;">Negotiate With the Contract</button>
+    <button id="btn8" style="display: none;">Fight the contract</button>
+    <h1 id="h8" style="display: none;">When You Are Negotiating With The Contract The Cool Cat Tells You its time to fight It Attacks The Contract The Contract fights back Option 1: Save The theif with you Option 2: Leave him and fight with cool cat</h1>
+    <button id="btn9" style="display: none;">Save The theif with you</button>
+    <button id="btn10" style="display: none;">Leave him and fight with cool cat</button>
+    <h1 id="h9" style="display: none;">The Theif Runs And Just when Your About to lose Everything and lose cool cat The Theif returns with THE COOL LIL BROTHER he beats the Contract and with the last contract breath it launches an attack on cool cat what will You Do?</h1>
+    <input type="text" id="input1" style="display: none;" placeholder="You Will"/>
+    <h1 id="h10" style="display: none;">You Saved Cool Cat But Your Stomach Is Cut You fall to the ground when you wake up you find out you did it Cool Cat offers you his ring for saving him </h1>
+    <button id="end" style="display: none;">Answer</button>
+    <h1 id="h11" style="display: none;">You fight with Cool Cat till death Your stomach is cut in half cool cat is dead next to you you regert everything but You Fell something strange!!</h1>
+    <button id="btn11" style="display: none;">Second Chance?</button>
+    <audio id="secondchance" src="re-zero-return-by-death.mp3"></audio>
+    <button id="special2" style="display: none;">Second Chance?</button>
+    <img src="coolcat2.png" alt="Cool Cat Image" style="display: none;" id="img2"/>
+    <button id="btn12" style="display: none;">Second Chance?</button>
+    <img src="coolcat3.png" alt="coolcat2" style="display: none;" id="img3"/>
+    <video id="coolvid" style="display: none;" >
+        <source src="COOL CAT.mp4" autoplay type="video/mp4">
+       <script>
+        document.getElementById("btn4").onclick = function() {
+            document.getElementById("h4").style.display = "none";
+            document.getElementById("btn3").style.display = "none";
+            document.getElementById("btn4").style.display = "none";
+            document.getElementById("special").style.display = "block";
+            document.getElementById("special2").style.display = "block";
+        };
+        document.getElementById("special2").onclick = function() {
+            document.getElementById("special").style.display = "none";
+            document.getElementById("special2").style.display = "none";
+            document.getElementById("h5").style.display = "block";
+            document.getElementById("btn5").style.display = "block";
+            document.getElementById("btn6").style.display = "block";
+            document.getElementById("secondchance").play();
+        };
+        document.getElementById("btn1").onclick = function() {
+            document.getElementById("h1").style.display = "none";
+            document.getElementById("h2").style.display = "none";
+            document.getElementById("btn1").style.display = "none";
+            document.getElementById("h3").style.display = "block";
+            document.getElementById("btn2").style.display = "block";
+            document.getElementById("img1").style.display = "block";
+        };
+        document.getElementById("btn2").onclick = function() {
+            document.getElementById("h3").style.display = "none";
+            document.getElementById("btn2").style.display = "none";
+            document.getElementById("img1").style.display = "none";
+            document.getElementById("h4").style.display = "block";
+            document.getElementById("btn3").style.display = "block";
+            document.getElementById("btn4").style.display = "block"; 
+        };
+        document.getElementById("btn3").onclick = function() {
+            document.getElementById("h4").style.display = "none";
+            document.getElementById("btn3").style.display = "none";
+            document.getElementById("btn4").style.display = "none";
+            document.getElementById("h5").style.display = "block";
+            document.getElementById("btn5").style.display = "block";
+            document.getElementById("btn6").style.display = "block";
+            document.getElementById("img3").style.display = "block";
+        };
+        document.getElementById("btn6").onclick = function() {
+            document.getElementById("h5").style.display = "none";
+            document.getElementById("btn5").style.display = "none";
+            document.getElementById("btn6").style.display = "none";
+            document.getElementById("h6").style.display = "block";
+            document.getElementById("btn12").style.display = "block";
+            document.getElementById("img3").style.display = "none";
+        };
+        document.getElementById("btn5").onclick = function() {
+            document.getElementById("h5").style.display = "none";
+            document.getElementById("btn5").style.display = "none";
+            document.getElementById("btn6").style.display = "none";
+            document.getElementById("h7").style.display = "block";
+            document.getElementById("btn7").style.display = "block";
+            document.getElementById("btn8").style.display = "block";
+            document.getElementById("img3").style.display = "none";
+        };
+        document.getElementById("btn7").onclick = function() {
+            document.getElementById("h7").style.display = "none";
+            document.getElementById("btn7").style.display = "none";
+            document.getElementById("btn8").style.display = "none";
+            document.getElementById("h8").style.display = "block";
+            document.getElementById("btn9").style.display = "block";
+            document.getElementById("btn10").style.display = "block";
+            document.getElementById("img2").style.display = "block";
+        };
+        document.getElementById("btn10").onclick = function() {
+            document.getElementById("h8").style.display = "none";
+            document.getElementById("btn9").style.display = "none";
+            document.getElementById("btn10").style.display = "none";
+            document.getElementById("h11").style.display = "block";
+            document.getElementById("btn11").style.display = "block";
+            document.getElementById("img2").style.display = "none";
+      };
+      document.getElementById("btn9").onclick = function() {
+            document.getElementById("h8").style.display = "none";
+            document.getElementById("btn9").style.display = "none";
+            document.getElementById("btn10").style.display = "none";
+            document.getElementById("h9").style.display = "block";
+            document.getElementById("input1").style.display = "block";
+            document.getElementById("end").style.display = "block";
+            document.getElementById("img2").style.display = "none";
+        };
+document.getElementById("end").onclick = function() {
+    const val = document.getElementById("input1").value.trim();
+
+    if (val === "Jump In The Way" || val === "push cool cat away") {
+        document.getElementById("h9").style.display = "none";
+        document.getElementById("input1").style.display = "none";
+        document.getElementById("h10").style.display = "block";
+
+        document.getElementById("coolvid").style.display = "block";
+        document.getElementById("coolvid").play();
+        document.getElementById("coolvid").loop = true;
+
+        document.getElementById("h8").style.display = "none";  
+        document.getElementById("btn9").style.display = "none";
+        document.getElementById("btn10").style.display = "none"; 
+        document.getElementById("btn12").style.display = "none";
+        document.getElementById("end").style.display = "none";
+    }
+};
+
+        document.getElementById("btn8").onclick = function() {
+            document.getElementById("h7").style.display = "none";
+            document.getElementById("btn7").style.display = "none";
+            document.getElementById("btn8").style.display = "none";
+            document.getElementById("h11").style.display = "block";
+            document.getElementById("btn11").style.display = "block";
+        };
+        document.getElementById("btn11").onclick = function() {
+            document.getElementById("h11").style.display = "none";
+            document.getElementById("btn11").style.display = "none";
+            document.getElementById("h8").style.display = "block";  
+            document.getElementById("btn9").style.display = "block";
+            document.getElementById("btn10").style.display = "block";
+            document.getElementById("secondchance").play();
+        };
+        document.getElementById("btn12").onclick = function() {
+            document.getElementById("h6").style.display = "none";
+            document.getElementById("btn12").style.display = "none";
+            document.getElementById("h7").style.display = "block";  
+            document.getElementById("btn7").style.display = "block";
+            document.getElementById("btn8").style.display = "block";
+            document.getElementById("secondchance").play();
+        };
+        </script>
+</body>
+</html>
